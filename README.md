@@ -35,6 +35,7 @@ in an entry — use `${VAR}` placeholders (CI rejects anything that looks like a
 
 | ID | Description | Source |
 |---|---|---|
+| `akii-seo-audit` | Audit a website in Claude Code for crawlability, indexing, on-page signals, structured data and readiness for AI search. Choose a quick scorecard, a full audit or a technical audit. | [akii-technologies-ltd/akii-seo-ai-search-optimizer](https://github.com/akii-technologies-ltd/akii-seo-ai-search-optimizer) |
 | `algorithmic-art` | Create generative and algorithmic art: patterns, fractals, and procedural visuals. | [anthropics/skills](https://github.com/anthropics/skills) |
 | `api-and-interface-design` | Design clean, evolvable APIs and interfaces: contracts, naming, versioning, and ergonomics. | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) |
 | `beautiful-article` | Turn content into beautifully formatted, publication-ready articles. | [ConardLi/garden-skills](https://github.com/ConardLi/garden-skills) |
