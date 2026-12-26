@@ -1,0 +1,15 @@
+{
+  "id": "steward",
+  "type": "mcp",
+  "name": "Steward",
+  "description": "Steward MCP — Brian Booms' x402 pay-per-call rail as MCP tools for agent commerce. 25 tools: paid calls settle in USDC on Base via the x402 protocol (most $0.01/call; trust_agent_attestation and trust_screen $0.02 each), and 11 tools are free, including the live catalog, a cheapest-route fee oracle across 6 crypto routes, public per-wallet receipts, and a 57-merchant directory. Built-in hard spend caps (per-call and per-24h ceilings); payments are verified cryptographically before delivery.",
+  "source": { "repo": "brianbooms/steward-mcp", "path": "." },
+  "mcp": {
+    "type": "stdio",
+    "command": "npx",
+    "args": ["-y", "@brianbooms/steward-mcp"],
+    "env": { "STEWARD_PAYER_KEY": "${STEWARD_PAYER_KEY}" }
+  },
+  "author": "Brian Booms",
+  "tags": ["payments", "x402", "micropayments", "agent-commerce", "trust", "verification"]
+}
