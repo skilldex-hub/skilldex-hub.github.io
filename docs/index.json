@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 120,
+  "count": 121,
   "entries": [
     {
       "id": "accessibility-compliance",
@@ -1524,6 +1524,23 @@
         "type": "http",
         "url": "https://mcp.vercel.com"
       }
+    },
+    {
+      "id": "akii-seo-audit",
+      "type": "skill",
+      "name": "Akii SEO Audit",
+      "description": "Audit a website in Claude Code for crawlability, indexing, on-page signals, structured data and readiness for AI search. Choose a quick scorecard, a full audit or a technical audit.",
+      "author": "Akii Technologies",
+      "source": {
+        "repo": "akii-technologies-ltd/akii-seo-ai-search-optimizer",
+        "path": "skills/seo-audit",
+        "ref": "main"
+      },
+      "tags": [
+        "seo",
+        "website-audit",
+        "claude-code"
+      ]
     },
     {
       "id": "algorithmic-art",
