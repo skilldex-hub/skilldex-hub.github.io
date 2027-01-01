@@ -165,6 +165,7 @@ in an entry — use `${VAR}` placeholders (CI rejects anything that looks like a
 | `time` | Reference MCP server for time and timezone conversions. | [modelcontextprotocol/servers](https://github.com/modelcontextprotocol/servers) |
 | `twilio` | Twilio's official (alpha) MCP server: SMS, voice, and the full Twilio API surface. | [twilio-labs/mcp](https://github.com/twilio-labs/mcp) |
 | `vercel` | Vercel's official remote MCP server: manage deployments, projects, and logs. |  |
+| `zipline` | Zipline's official remote MCP server: read GitHub Actions job logs, re-run jobs, and check run costs on Zipline's hosted runners. |  |
 
 <!-- REGISTRY:END -->
 

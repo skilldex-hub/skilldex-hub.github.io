@@ -1,0 +1,16 @@
+{
+  "id": "zipline",
+  "type": "mcp",
+  "name": "Zipline",
+  "description": "Zipline's official remote MCP server: read GitHub Actions job logs, re-run jobs, and check run costs on Zipline's hosted runners.",
+  "author": "Zipline",
+  "tags": [
+    "ci",
+    "github-actions",
+    "devops"
+  ],
+  "mcp": {
+    "type": "http",
+    "url": "https://zipline.fast/mcp"
+  }
+}
