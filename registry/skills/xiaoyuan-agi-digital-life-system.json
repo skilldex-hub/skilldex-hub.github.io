@@ -1,0 +1,18 @@
+{
+  "id": "xiaoyuan-agi-digital-life-system",
+  "type": "skill",
+  "name": "小袁AGI 小袁数字生命系统（全系统版）+通用人工智能",
+  "description": "Portable engineering snapshot of the Xiaoyuan Digital Life System: 61 Python runtime modules, a unified CLI entry point, 88 pytest tests, an offline rule sandbox, and default-deny cloud-access gates with explicit consent and sensitive-input checks. For inspecting, auditing, or deploying the full system package rather than a single prompt or lightweight skill.",
+  "source": {
+    "repo": "xiaoyuanagi/xiaoyuan-agi-digital-life-system",
+    "path": "."
+  },
+  "author": "Yuntian Cong (xiaoyuanagi)",
+  "tags": [
+    "ai-agent",
+    "digital-life",
+    "python",
+    "offline-sandbox",
+    "research-tooling"
+  ]
+}

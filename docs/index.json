@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "count": 120,
+  "count": 121,
   "entries": [
     {
       "id": "accessibility-compliance",
@@ -2330,6 +2330,24 @@
         "repo": "obra/superpowers",
         "path": "skills/writing-skills"
       }
+    },
+    {
+      "id": "xiaoyuan-agi-digital-life-system",
+      "type": "skill",
+      "name": "\u5c0f\u8881AGI \u5c0f\u8881\u6570\u5b57\u751f\u547d\u7cfb\u7edf\uff08\u5168\u7cfb\u7edf\u7248\uff09+\u901a\u7528\u4eba\u5de5\u667a\u80fd",
+      "description": "Portable engineering snapshot of the Xiaoyuan Digital Life System: 61 Python runtime modules, a unified CLI entry point, 88 pytest tests, an offline rule sandbox, and default-deny cloud-access gates with explicit consent and sensitive-input checks. For inspecting, auditing, or deploying the full system package rather than a single prompt or lightweight skill.",
+      "source": {
+        "repo": "xiaoyuanagi/xiaoyuan-agi-digital-life-system",
+        "path": "."
+      },
+      "author": "Yuntian Cong (xiaoyuanagi)",
+      "tags": [
+        "ai-agent",
+        "digital-life",
+        "python",
+        "offline-sandbox",
+        "research-tooling"
+      ]
     },
     {
       "id": "xlsx",

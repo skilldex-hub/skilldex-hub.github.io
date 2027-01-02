@@ -86,6 +86,7 @@ in an entry — use `${VAR}` placeholders (CI rejects anything that looks like a
 | `webapp-testing` | Test local web applications with Playwright: navigate, interact, screenshot, and verify behavior. | [anthropics/skills](https://github.com/anthropics/skills) |
 | `writing-plans` | Superpowers planning skill: turn goals into executable, verifiable implementation plans. | [obra/superpowers](https://github.com/obra/superpowers) |
 | `writing-skills` | Meta-skill for authoring effective Claude Code skills. | [obra/superpowers](https://github.com/obra/superpowers) |
+| `xiaoyuan-agi-digital-life-system` | Portable engineering snapshot of the Xiaoyuan Digital Life System: 61 Python runtime modules, a unified CLI entry point, 88 pytest tests, an offline rule sandbox, and default-deny cloud-access gates with explicit consent and sensitive-input checks. For inspecting, auditing, or deploying the full system package rather than a single prompt or lightweight skill. | [xiaoyuanagi/xiaoyuan-agi-digital-life-system](https://github.com/xiaoyuanagi/xiaoyuan-agi-digital-life-system) |
 | `xlsx` | Create and edit Excel .xlsx spreadsheets: formulas, charts, pivot tables, and data analysis. | [anthropics/skills](https://github.com/anthropics/skills) |
 
 ### Subagents
